@@ -25,3 +25,11 @@
 .solar-toggle.active { border-color:rgba(255,211,127,.55); color:#fff0cb; background:rgba(147,102,34,.22); box-shadow:inset 0 0 0 1px rgba(255,211,127,.15); }
 @media(prefers-reduced-motion:reduce){.instrument-console,.atmosphere-veil{animation:none}.observe-button,.reset-button,.file-control,.segmented-control button{transition:none}}
 .line-opacity-range { width:100%; accent-color:#55d8e8; }.line-intensity-control { display:grid; gap:8px; padding:11px; border:1px solid rgba(110,225,238,.16); background:linear-gradient(90deg,rgba(12,43,57,.26),rgba(1,9,21,.32)); }.zoom-readout { display:block; margin-top:6px; color:#76dfea; font-family:"IBM Plex Mono",monospace; font-size:9px; letter-spacing:.05em; }
+
+/* HYG-only sky: no fixed stellar image; celestial layers all live in the WebGL sphere. */
+.observatory-shell { background:radial-gradient(ellipse 72% 58% at 71% 54%,#071728 0%,#030c1b 46%,#010611 100%); }
+.ambient-grid { opacity:.07; }
+.atmosphere-veil { opacity:.72; background:radial-gradient(ellipse 78% 26% at 72% 100%,rgba(39,111,142,.16),transparent 72%),linear-gradient(0deg,rgba(1,6,17,.62) 0%,rgba(3,12,26,.10) 25%,transparent 55%),radial-gradient(ellipse 48% 82% at 76% 42%,rgba(72,154,184,.055),transparent 72%); }
+.atlas-block { background:linear-gradient(135deg,rgba(12,39,57,.44),rgba(3,12,27,.63)); }
+.milky-toggle.active { border-color:rgba(145,176,255,.5); color:#e4ebff; background:rgba(79,96,158,.24); box-shadow:inset 0 0 0 1px rgba(145,176,255,.16); }
+.horizon-card { background:linear-gradient(135deg,rgba(8,24,43,.86),rgba(2,9,22,.8)); }
