@@ -140,9 +140,10 @@
 
 # GitHub Pages (qua2000/Orbit-Room) 公開対応
 
-- [ ] 静的アセット（HYGカタログ, 星座線, 天の川GeoJSON）を `client/public/data/` へ配置する。
-- [ ] `client/src/components/Planetarium.tsx` のデータ参照パスを環境変数化し、ローカルデータへの切り替えを可能にする。
-- [ ] `vite.config.ts` に `base: '/Orbit-Room/'` 設定を追加し、GitHub Pagesのサブパスに対応する。
-- [ ] GitHub Actions ワークフロー（`.github/workflows/deploy.yml`）を作成し、自動ビルド・デプロイを設定する。
-- [ ] ローカルビルドで GitHub Pages 向けのパス解決が正しく行われるか検証する。
-- [ ] Manus公開版との動作互換性を維持できているか最終確認する。
+- [x] 静的アセット（HYGカタログ, 星座線, 天の川GeoJSON）を `client/public/data/` へ配置する。
+- [x] `client/src/components/Planetarium.tsx` のデータ参照パスを環境変数化し、ローカルデータへの切り替えを可能にする。
+- [x] `vite.config.ts` に `base: '/Orbit-Room/'` 設定を追加し、GitHub Pagesのサブパスに対応する。
+- [x] GitHub Actions ワークフロー（`.github/workflows/deploy.yml`）を作成し、自動ビルド・デプロイを設定する。
+- [x] `wouter` のRouterにGitHub Pagesのサブパスを設定し、クライアントルーティングを対応させる。
+- [x] ローカルビルドで GitHub Pages 向けのパス解決が正しく行われるか検証する。
+- [x] Manus公開版との動作互換性を維持できているか最終確認する。
